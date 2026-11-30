@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aktien-Radar</title>
+<meta name="description" content="Tägliche Analyse und Bewertung von Aktien aus USA und Europa">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24 L11 16 L16 20 L27 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="7" r="2.6" fill="currentColor"/></svg><span>Aktien-Radar</span></a>
+  <nav class="tabs">
+    <a href="#/" data-tab="home">Übersicht</a>
+    <a href="#/liste" data-tab="liste">Alle Aktien</a>
+    <a href="#/merkliste" data-tab="merkliste">Merkliste</a>
+  </nav>
+  <div class="stand" id="stand"></div>
+</header>
+<main id="app"><div class="loading">Daten werden geladen …</div></main>
+<footer class="foot">
+  Automatisch erzeugte Kennzahlen-Auswertung auf Basis von Yahoo-Finance-Daten. Keine Anlageberatung – Daten können fehlerhaft oder verzögert sein. Prüfe jede Entscheidung selbst.
+  <a href="#/methodik">Wie wird bewertet?</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
